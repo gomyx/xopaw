@@ -1,8 +1,9 @@
 # denij
 
-Need dedup sort for log files without pulling in a framework? denij does that one job in plain Python. This is part of the Dovrenhake project.
+Need dedup sort for log files without pulling in a framework? denij does that one job in plain Python.
 
 denij: compact log utility for dedup sort (python)
+
 
 ## Documentation
 
