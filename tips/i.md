@@ -1,8 +1,9 @@
 # tirup
 
-This repository holds tirup, a dependency-free Python helper that makes line watch on text strings predictable. This is part of the Dovrenhake project.
+This repository holds tirup, a dependency-free Python helper that makes line watch on text strings predictable.
 
 tirup: compact text utility for line watch (python)
+
 
 ## Documentation
 
